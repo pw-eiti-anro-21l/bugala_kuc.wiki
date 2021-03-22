@@ -8,7 +8,8 @@ Kacper Bugała
 
 1. **Wstęp**
 
-W tym zadaniu laboratoryjnym naszym celem było zaimplementowanie własnego pakietu  w ros2, którego funkcją miało być sterowanie węzłem (node) turtlesim przy pomocy wybranych przez nas klawiszy. Nasz pakiet miał być publisherem, który poprzez odpowiednie tematy (topic) będzie wpływać na tutlesima, który jest ich subscriberem.
+W tym zadaniu laboratoryjnym naszym celem było zaimplementowanie własnego pakietu  w ros2, którego funkcją miało być sterowanie węzłem (node) turtlesim przy pomocy wybranych przez nas klawiszy. Nasz pakiet miał być publisherem, który poprzez odpowiednie tematy (topic) będzie wpływać na turtlesima, który jest ich subscriberem.
+
 2. **Implementacja programu**
 
 Nasz pakiet _py_key_control_ publikuje na temacie _/turtle1/cmd_vel_, skąd zmiany prędkości zostały przekazywane do _turtlesim_node_, jako do swojego subscribera. Stworzony przez nas publisher nazywa się _py_key_control_pub.py_, a graf powiązań można odczytać w załączniku 1.
