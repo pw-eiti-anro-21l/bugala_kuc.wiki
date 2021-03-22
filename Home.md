@@ -1,5 +1,5 @@
-Welcome to the bugala_kuc wiki!
-**Dokumentacja projektu**
+Welcome to the bugala_kuc wiki!``
+**Dokumentacja projektu**``
 Jan Kuc
 Kacper Bugała
 1. **Wstęp**
