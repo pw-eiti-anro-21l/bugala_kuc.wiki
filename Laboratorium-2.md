@@ -24,5 +24,5 @@ ros2 launch joint_publisher.launch.py
 ![Robot](https://user-images.githubusercontent.com/80178177/114377371-e08a1200-9b86-11eb-8a1d-419c579038d3.png)
 
 ## O manipulatorze:
-[172850197_180477450591174_1039201202777954654_n](https://user-images.githubusercontent.com/80178177/114377371-e08a1200-9b86-11eb-8a1d-419c579038d3.png)
+![dh](https://user-images.githubusercontent.com/80178177/114378450-019f3280-9b88-11eb-9be0-b885028a6195.png)
 Na podstawie tablicy DH podawanej w ustalonej przez nas konwencji, tj. w wierszach, parametry oddzielone przecinkami, oraz serwera parametrów w formacie .json, plik rpy_calculator.py tworzy plik urdf w formacie .xml ze wszystkimi parametrami gotowymi do prezentacji robota. Wykorzystaliśmy bibliotekę ElementTree do tworzenia reprezentacji jointów i linków w notacji urdf
