@@ -21,8 +21,7 @@ a następnie w równoległym oknie konsoli:
 ```python
 ros2 launch joint_publisher.launch.py
 ```
-        
-#TUTAJ SCREEN
+![Robot](https://user-images.githubusercontent.com/80178177/114377371-e08a1200-9b86-11eb-8a1d-419c579038d3.png)
 
 ## O manipulatorze:
 #TUTAJ DH
