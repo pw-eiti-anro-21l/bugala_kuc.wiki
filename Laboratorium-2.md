@@ -1,8 +1,8 @@
 # Uruchomienie programu
 
-Dostępne są dwie symulacje robota. Należy wejść do katalogu /launch, a następnie  uruchamiamy następującymi poleceniami:
+Dostępne są dwie symulacje robota. Należy wejść do katalogu /launch, a następnie uruchamiamy następującymi poleceniami:
 ```python
-source ~/dev_ws/install/setup.bash
+source /install/setup.bash #będąc w folderze z repozytorium
 colcon build --symlink-install --packages-select urdf_lab2b
 ```
 
