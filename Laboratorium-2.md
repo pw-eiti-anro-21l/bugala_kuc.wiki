@@ -3,7 +3,7 @@
 Dostępne są dwie symulacje robota. Należy wejść do katalogu /launch, a następnie  uruchamiamy następującymi poleceniami:
 ```python
 source ~/dev_ws/install/setup.bash
-colcon build --symlink-install --packages-select my_urdf
+colcon build --symlink-install --packages-select urdf_lab2b
 ```
 
 **Nieruchome stawy**: 
