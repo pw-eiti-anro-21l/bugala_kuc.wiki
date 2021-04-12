@@ -21,8 +21,8 @@ a następnie w równoległym oknie konsoli:
 ```python
 ros2 launch joint_publisher.launch.py
 ```
-![Robot](https://user-images.githubusercontent.com/80178177/114377371-e08a1200-9b86-11eb-8a1d-419c579038d3.png)<br/>
-schemat mechanizmu komunikacji i struktury systemu
+![Robot](https://user-images.githubusercontent.com/80178177/114377371-e08a1200-9b86-11eb-8a1d-419c579038d3.png)<br/><br/>
+**Schemat mechanizmu komunikacji i struktury systemu**:
 ![rosgraph](https://user-images.githubusercontent.com/80012865/114384409-f6033a00-9b8e-11eb-8d9d-7904b629ed3d.png)
 ## O manipulatorze:
 ![dh](https://user-images.githubusercontent.com/80178177/114378450-019f3280-9b88-11eb-9be0-b885028a6195.png)<br/>
