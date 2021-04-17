@@ -20,7 +20,8 @@ a następnie w równoległym oknie konsoli:
 ```python
 ros2 launch urdf_lab2b joint_publisher.launch.py
 ```
-![Robot](https://user-images.githubusercontent.com/80178177/114377371-e08a1200-9b86-11eb-8a1d-419c579038d3.png)<br/><br/>
+
+![Zrzut ekranu 2021-04-17 o 14 30 05](https://user-images.githubusercontent.com/80012865/115113349-26c9e180-9f8a-11eb-89be-1f03d77c76e7.png)<br/><br/>
 **Schemat mechanizmu komunikacji i struktury systemu**:<br/>
 ![rosgraph](https://user-images.githubusercontent.com/80012865/114384409-f6033a00-9b8e-11eb-8d9d-7904b629ed3d.png)
 ## O manipulatorze:
