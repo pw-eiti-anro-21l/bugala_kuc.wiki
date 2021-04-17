@@ -4,7 +4,7 @@ Dostępne są dwie symulacje robota - z nieruchomymi oraz z ruchomymi stawami. W
 ```python
 colcon build --packages-select urdf_lab2b
 ```
-Następnie uruchamiamy wybraną symulację:<br/>
+Następnie uruchamiamy wybraną symulację:<br/><br/>
 **Nieruchome stawy**: 
 ```python
 ros2 launch urdf_lab2b robot_lab2.launch.py
