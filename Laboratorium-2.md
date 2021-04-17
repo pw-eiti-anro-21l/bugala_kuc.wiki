@@ -1,32 +1,31 @@
 # Uruchomienie programu
 
-Dostępne są dwie symulacje robota. Należy wejść do katalogu /launch, a następnie uruchamiamy następującymi poleceniami:
+Dostępne są dwie symulacje robota.
 ```python
-source /install/setup.bash #będąc w folderze z repozytorium
-colcon build --symlink-install --packages-select urdf_lab2b
+colcon build --packages-select urdf_lab2b
 ```
 
 **Nieruchome stawy**: 
 ```python
-ros2 launch robot_lab2.launch.py
+ros2 launch urdf_lab2b robot_lab2.launch.py
 ```
 
 
 **Ruchome stawy**: 
 ```python
-ros2 launch move_robot_lab2.launch.py
+ros2 launch urdf_lab2b move_robot_lab2.launch.py
 ```
 a następnie w równoległym oknie konsoli:
 
 ```python
-ros2 launch joint_publisher.launch.py
+ros2 launch urdf_lab2b joint_publisher.launch.py
 ```
 ![Robot](https://user-images.githubusercontent.com/80178177/114377371-e08a1200-9b86-11eb-8a1d-419c579038d3.png)<br/><br/>
 **Schemat mechanizmu komunikacji i struktury systemu**:<br/>
 ![rosgraph](https://user-images.githubusercontent.com/80012865/114384409-f6033a00-9b8e-11eb-8d9d-7904b629ed3d.png)
 ## O manipulatorze:
 ![dh](https://user-images.githubusercontent.com/80178177/114378450-019f3280-9b88-11eb-9be0-b885028a6195.png)<br/>
-Na podstawie tablicy DH podawanej w ustalonej przez nas konwencji, tj. w wierszach, parametry oddzielone przecinkami, oraz serwera parametrów w formacie .json, plik rpy_calculate.py tworzy plik urdf w formacie .xml ze wszystkimi parametrami gotowymi do prezentacji robota. Wykorzystaliśmy bibliotekę ElementTree do tworzenia reprezentacji jointów i linków w notacji urdf - pliki:<br/>
+Na podstawie tablicy DH podawanej w ustalonej przez nas konwencji, tj. w wierszach, parametry oddzielone przecinkami, oraz pliku z parametrami fizyki linków w formacie .json, plik _rpy_calculate.py_ tworzy plik urdf w formacie .xml ze wszystkimi parametrami gotowymi do prezentacji robota. Przy liczeninu parametrów xyz oraz rpy dla każdego z jointów, program zapisuje także paramtry 'length' i 'xyz' dla każdego z linków, a więc te dwie wartości nie są "na stałe" przypisane w pliku '_parts_params.json_'. Dzięki temu funkcja _link_xml_creator.py_ tworząca poszczególne reprezentacje linków w urdf czyta wszystkie potrzebne wartości z pewnego rodzaju serwera parametrów. Wykorzystaliśmy bibliotekę ElementTree do tworzenia reprezentacji jointów i linków w notacji urdf - pliki:<br/>
 ```python
 robot_lab2_fixed.urdf.xml #plik urdf reprezentacji robota z zablokowanymi stawami
 robot_lab2.urdf.xml #plik urdf reprezentacji robota z ruchomymi stawami
