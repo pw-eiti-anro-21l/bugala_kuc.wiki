@@ -1,6 +1,6 @@
 # Uruchomienie programu
 
-Dostępne są dwie symulacje robota - z nieruchomymi oraz z ruchomymi stawami. W celu odpalenia reprezentacji robota w rvizie należy najpierw 'zbudować' pakiet poniższym poleceniem:
+Dostępne są dwie symulacje robota - z nieruchomymi oraz z ruchomymi stawami. W celu uruchomienia reprezentacji robota w rvizie należy najpierw 'zbudować' pakiet poniższym poleceniem:
 ```python
 colcon build --packages-select urdf_lab2b
 ```
