@@ -29,4 +29,4 @@ Aby uruchomic program, nalezy uzyc podanych komend:
 ![Zrzut ekranu 2021-04-26 o 10 37 44](https://user-images.githubusercontent.com/80012865/116054568-15fd2800-a67c-11eb-9412-c751ad6480dc.png)
 
 # Schemat komunikacji
-
+![Zrzut ekranu 2021-04-26 o 10 39 11](https://user-images.githubusercontent.com/80012865/116054703-3b8a3180-a67c-11eb-92e7-269ab3c1f377.png)
