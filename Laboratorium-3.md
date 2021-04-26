@@ -25,6 +25,8 @@ Aby uruchomic program, nalezy uzyc podanych komend:
 
 
 # Testy
+Krótsze osie na końcówce robota odpowiadają wizualizacji działania Node'a Kdl, a dłuższe i grubsze osie odpowiadają węzłowi Kdl.<br/>
+
 ![Zrzut ekranu 2021-04-26 o 10 37 00](https://user-images.githubusercontent.com/80012865/116054379-e5b58980-a67b-11eb-8f8e-5656cbd2555b.png)
 ![Zrzut ekranu 2021-04-26 o 10 37 44](https://user-images.githubusercontent.com/80012865/116054568-15fd2800-a67c-11eb-9412-c751ad6480dc.png)
 
