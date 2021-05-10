@@ -20,6 +20,8 @@ Aby uruchomić program, należy użyć podanych komend:
 
 `ros2 run jint_client <joint_0_1_sv> <joint_1_2_sv> <joint_2_3_sv> <time> <method>` - uruchomienie client'a węzła interpolującego układ w przestrzeni operacyjnej
 
+
+Dla wersji __oint__, po uruchomieniu programu RViz należy skorzystać z opcji _add_ w prawym dolnym rogu, a następnie dodać _oint_pose_ z zakładki _by topic_. Pozwoli to nam zwizualizować ruch końcówki robota w programie.
 # Pozostale pliki zrodlowe:
 ## /lab4
 `jint.py` - service węzła interpolującego trajektorię w przestrzeni konfiguracyjnej
@@ -34,3 +36,16 @@ Aby uruchomić program, należy użyć podanych komend:
 `robot_lab2.urdf.xml` - zapis konstrukcji naszego robota w notacji _urdf_ (z poprzedniego zadania)
 
 `robot_lab2.rviz` - plik uruchamiany w programie rviz (reprezentacja robota)
+
+## metody interpolacji
+__Interpolacja trapezowa__ 
+W wersji rozszerzonej zastosowaliśmy interpolację trapezową.
+Interpolacja ta polega na ustaleniu zmiennych prędkości poruszania się stawów. Początkowo, prędkość jednostajnie rośnie od 0 (wartości początkowej) do wartości maksymalnej. Następnie przez ustalony okres czasu wartość maksymalna prędkości jest podtrzymywana, aby ostatecznie przejść do fazy zwalniania - prędkość zmniejszana jest również liniowo. Taka interpolacja jest bardziej zbliżona do rzeczywistych warunków. 
+
+Czas w którym prędkości końcówki rośnie liniowo: od początku do 0.25 czasu trwania ruchu.
+Czas w którym prędkości końcówki jest stała: od 0.25 do 0.75 czasu trwania ruchu.
+Czas w którym prędkości końcówki maleje liniowo: od 0.75 czasu trwania ruchu do końca.
+
+Po testach ustaliliśmy powyższe czasy, a następnie wyliczyliśmy jaki jest stosunek maksymalnej prędkości przy interpolacji trapezowej wzgledem interpolacji liniowej.
+
+Poniżej załączamy zrzuty ekranu
