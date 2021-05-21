@@ -11,14 +11,14 @@ Aby uruchomić program, należy użyć podanych komend:
 
 `ros2 launch lab4 jint.launch.py` - uruchomienie service dla węzła interpolującego trajektorię w przestrzeni konfiguracyjnej
 
-`ros2 run jint_client <joint_0_1_sv> <joint_1_2_sv> <joint_2_3_sv> <time> <method>` - uruchomienie client'a węzła interpolującego trajektorię w przestrzeni konfiguracyjnej
+`ros2 run lab4 jint_client <joint_0_1_sv> <joint_1_2_sv> <joint_2_3_sv> <time> <method>` - uruchomienie client'a węzła interpolującego trajektorię w przestrzeni konfiguracyjnej
 
 ## wersja __oint__
 `ros2 launch lab4 lab4.launch.py` - uruchomienie wizualizacji robota w programie rviz oraz joint_state_publisher
 
 `ros2 launch lab4 oint.launch.py` - uruchomienie service dla węzła interpolującego układ w przestrzeni operacyjnej
 
-`ros2 run jint_client <joint_0_1_sv> <joint_1_2_sv> <joint_2_3_sv> <time> <method>` - uruchomienie client'a węzła interpolującego układ w przestrzeni operacyjnej
+`ros2 run lab4 oint_client <set_x> <set_y> <set_z> <roll> <pitch> <yaw> <time> <method>` - uruchomienie client'a węzła interpolującego układ w przestrzeni operacyjnej
 
 
 Dla wersji __oint__, po uruchomieniu programu RViz należy skorzystać z opcji _add_ w prawym dolnym rogu, a następnie dodać _oint_pose_ z zakładki _by topic_. Pozwoli to nam zwizualizować ruch końcówki robota w programie.
