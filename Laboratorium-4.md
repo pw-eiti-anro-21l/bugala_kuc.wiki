@@ -92,4 +92,4 @@ Czas w którym prędkości końcówki maleje liniowo: od 0.75 czasu trwania ruch
 
 Po testach ustaliliśmy powyższe czasy, a następnie wyliczyliśmy jaki jest stosunek maksymalnej prędkości przy interpolacji trapezowej wzgledem interpolacji liniowej.
 
-##Zrzuty ekranu
+## Zrzuty ekranu
