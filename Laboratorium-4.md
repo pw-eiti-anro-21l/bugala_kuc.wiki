@@ -44,13 +44,13 @@ Dzięki wyżej wymienionym plikom możemy uruchamiać np. jint_client zadając o
 
 struktura pliku `Interpolation.srv`:
  
-`float64 joint_0_1_sv   #set value każdego stawu
-float64 joint_1_2_sv   
-float64 joint_2_3_sv
-float64 time      #czas interpolacji
-string method    #metoda interpolacji
+`float64 joint_0_1_sv   #set value każdego stawu`
+`float64 joint_1_2_sv`   
+`float64 joint_2_3_sv`
+`float64 time      #czas interpolacji`
+`string method    #metoda interpolacji`
 
-string output`
+`string output`
 
 ## metody interpolacji
 __Interpolacja liniowa__
