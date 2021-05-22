@@ -1,8 +1,9 @@
 # Laboratorium 4
 
 # Zbudowanie
-`colcon build --packages-select lab4`
 `colcon build --packages-select lab4_interfaces`
+
+`colcon build --packages-select lab4`
 
 # Uruchomienie
 Aby uruchomić program, należy użyć podanych komend:
