@@ -57,6 +57,27 @@ struktura pliku `Interpolation.srv`:
 
 `string output`
 
+
+struktura pliku `OInterpolation.srv`:
+ 
+`float64 x_sv   #set value współrzędnych xyz`</br>
+
+`float64 y_sv`</br>   
+
+`float64 z_sv`</br>
+
+`float64 roll_sv   #set value współrzędnych rpy`</br>
+
+`float64 pitch_sv`</br>   
+
+`float64 yaw_sv`</br>
+
+`float64 time      #czas interpolacji`</br>
+
+`string method    #metoda interpolacji`</br>
+
+`string output`
+
 ## metody interpolacji
 __Interpolacja liniowa__
 W wersji podstawowej zastosowaliśmy interpolację liniową, a więc prędkość końcówki robota była stała podczas trwania całego procesu interpolacji.
