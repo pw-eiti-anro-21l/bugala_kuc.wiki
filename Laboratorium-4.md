@@ -93,3 +93,9 @@ Czas w którym prędkości końcówki maleje liniowo: od 0.75 czasu trwania ruch
 Po testach ustaliliśmy powyższe czasy, a następnie wyliczyliśmy jaki jest stosunek maksymalnej prędkości przy interpolacji trapezowej wzgledem interpolacji liniowej.
 
 ## Zrzuty ekranu
+
+Struktura komunikacji dla jint:
+![rosgraph1](https://user-images.githubusercontent.com/80012865/119233002-4b841c80-bb27-11eb-8076-881c4d2aa427.png)
+
+Struktura komunikacji dla oint:
+![rosgraph3](https://user-images.githubusercontent.com/80012865/119233027-68b8eb00-bb27-11eb-866a-1425028c0574.png)
