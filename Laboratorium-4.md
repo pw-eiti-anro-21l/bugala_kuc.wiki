@@ -49,7 +49,7 @@ float64 joint_1_2_sv
 float64 joint_2_3_sv
 float64 time      #czas interpolacji
 string method    #metoda interpolacji
----
+
 string output`
 
 ## metody interpolacji
