@@ -37,7 +37,25 @@ Dla wersji __oint__, po uruchomieniu programu RViz należy skorzystać z opcji _
 
 `robot_lab2.rviz` - plik uruchamiany w programie rviz (reprezentacja robota)
 
+## /lab4_interfaces
+`Interpolation.srv` - plik będący customowym servicem wykorzystywanym podczas komunikacji z węzłem jint
+`OInterpolation.srv` - plik będący customowym servicem wykorzystywanym podczas komunikacji z węzłem oint
+Dzięki wyżej wymienionym plikom możemy uruchamiać np. jint_client zadając odpowiednie parametry interpolacji.
+
+struktura pliku `Interpolation.srv`:
+ 
+`float64 joint_0_1_sv   #set value każdego stawu
+float64 joint_1_2_sv   
+float64 joint_2_3_sv
+float64 time      #czas interpolacji
+string method    #metoda interpolacji
+---
+string output`
+
 ## metody interpolacji
+__Interpolacja liniowa__
+W wersji podstawowej zastosowaliśmy interpolację liniową, a więc prędkość końcówki robota była stała podczas trwania całego procesu interpolacji.
+
 __Interpolacja trapezowa__ 
 W wersji rozszerzonej zastosowaliśmy interpolację trapezową.
 Interpolacja ta polega na ustaleniu zmiennych prędkości poruszania się stawów. Początkowo, prędkość jednostajnie rośnie od 0 (wartości początkowej) do wartości maksymalnej. Następnie przez ustalony okres czasu wartość maksymalna prędkości jest podtrzymywana, aby ostatecznie przejść do fazy zwalniania - prędkość zmniejszana jest również liniowo. Taka interpolacja jest bardziej zbliżona do rzeczywistych warunków. 
