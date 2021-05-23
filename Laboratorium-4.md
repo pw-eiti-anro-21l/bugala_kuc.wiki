@@ -100,5 +100,5 @@ Struktura komunikacji dla jint:
 Struktura komunikacji dla oint:
 ![rosgraph3](https://user-images.githubusercontent.com/80012865/119233027-68b8eb00-bb27-11eb-866a-1425028c0574.png)
 
-Przykładowy efekt interpolacji dal oint:
+Przykładowy efekt interpolacji dla oint:
 ![Zrzut ekranu 2021-05-22 o 21 14 43](https://user-images.githubusercontent.com/80012865/119278879-6a1e0c80-bc28-11eb-8dca-4cef6e149177.png)
