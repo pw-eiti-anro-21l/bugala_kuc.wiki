@@ -42,6 +42,8 @@ struktura pliku `InvKin.srv`:
 
 ## metody
 
+Obie metody zaczynaja sie od ruchu manipulatora do pozycji, od ktorej zaczniemy rysowac ksztalt. Dla ruchu po prostokacie jest to lewy dolny wierzcholek, dla elipsy punkt najbardziej wysuniety w prawo.
+
 __Ruch po prostokącie__
 W pierwszej wersji zadajemy końcówce polecenie ruchu po prostokącie. Zdecydowaliśmy, że podzielimy ten proces na 4 kroki:
 - ruch w prawo o a,
@@ -58,6 +60,8 @@ __Prostokąt:__
 `pos_z = current_position[2] + z/steps*step`
 
 __Elipsa:__
+
+Zgodnie ze analitycznym rownaniem elipsy: 
 
 `pos_y = current_position[1] + a*cos(2*pi*step/steps)`
 
