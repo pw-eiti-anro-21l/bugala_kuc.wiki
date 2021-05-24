@@ -112,3 +112,11 @@ Struktura komunikacji dla oint:
 
 Przykładowy efekt interpolacji dla oint:
 ![Zrzut ekranu 2021-05-22 o 21 14 43](https://user-images.githubusercontent.com/80012865/119278879-6a1e0c80-bc28-11eb-8dca-4cef6e149177.png)
+
+## Wykresy
+
+Przebieg pozycji stawów dla interpolacji liniowej (set values: 1.1 -0.6 1):
+![Zrzut ekranu 2021-05-24 o 13 16 42](https://user-images.githubusercontent.com/80012865/119341104-b0f51c00-bc93-11eb-8bcb-b6e39ad41b7b.png)
+
+Przebieg pozycji stawów dla interpolacji trapezowej (set values: 1.1 -0.6 1):
+![Zrzut ekranu 2021-05-24 o 13 21 54](https://user-images.githubusercontent.com/80012865/119341196-c79b7300-bc93-11eb-93db-357589e193e4.png)
