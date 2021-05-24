@@ -14,7 +14,7 @@ Aby uruchomić program, należy użyć podanych komend:
 
 `ros2 run lab4 jint_client <joint_0_1_sv> <joint_1_2_sv> <joint_2_3_sv> <time> <method> ext` - uruchomienie client'a węzła interpolującego trajektorię w przestrzeni konfiguracyjnej
 
-## wersja __oint__
+## Wersja __oint__
 `ros2 launch lab4 lab4.launch.py` - uruchomienie wizualizacji robota w programie rviz oraz joint_state_publisher
 
 `ros2 launch lab4 oint.launch.py` - uruchomienie service dla węzła interpolującego układ w przestrzeni operacyjnej
@@ -43,7 +43,7 @@ Dla wersji __oint__, po uruchomieniu programu RViz należy skorzystać z opcji _
 `OInterpolation.srv` - plik będący customowym servicem wykorzystywanym podczas komunikacji z węzłem oint
 Dzięki wyżej wymienionym plikom możemy uruchamiać np. jint_client zadając odpowiednie parametry interpolacji.
 
-struktura pliku `Interpolation.srv`:
+Struktura pliku `Interpolation.srv`:
  
 `float64 joint_0_1_sv   #set value każdego stawu`</br>
 
@@ -58,7 +58,7 @@ struktura pliku `Interpolation.srv`:
 `string output`
 
 
-struktura pliku `OInterpolation.srv`:
+Struktura pliku `OInterpolation.srv`:
  
 `float64 x_sv   #set value współrzędnych xyz`</br>
 
