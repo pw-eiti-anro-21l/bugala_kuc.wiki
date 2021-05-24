@@ -52,11 +52,15 @@ W pierwszej wersji zadajemy końcówce polecenie ruchu po prostokącie. Zdecydow
 W obu wersjach czyli (__Ruch po prostokącie__ i __Ruch po elipsie__) interpolując ruch po danym kształcie zmieniamy tylko współrzędne __y__ i __z__ w następujący sposób:
 
 __Prostokąt:__
-`pos_y = current_position[1] + y/steps*step      #steps różni się w zależności od rysowanego aktualnie boku, y i z to mają wartość z [a, b, -a, -b]`</br>
+
+`pos_y = current_position[1] + y/steps*step      #steps różni się w zależności od rysowanego aktualnie boku, y i z to mają wartość z [a, b, -a, -b]`
+
 `pos_z = current_position[2] + z/steps*step`
 
 __Elipsa:__
+
 pos_y = current_position[1] + a*cos(2*pi*step/steps)
+
 pos_z = current_position[2] + b*sin(2*pi*step/steps)
 
 ## Zrzuty ekranu:
