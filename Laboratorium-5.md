@@ -80,7 +80,9 @@ Ruch końcówki po elipsie:
 
 
 
-Wykres wartości stawów dla ruchu po prostokącie: </br>
+Wykres wartości stawów dla ruchu po prostokącie:
+
+ </br>
 ![image](https://user-images.githubusercontent.com/80178177/119369771-d7777f00-bcb4-11eb-965b-0cc1baf18cad.png)
 
 
