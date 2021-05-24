@@ -53,7 +53,7 @@ W obu wersjach czyli (__Ruch po prostokącie__ i __Ruch po elipsie__) interpoluj
 
 __Prostokąt:__
 
-`pos_y = current_position[1] + y/steps*step      #steps różni się w zależności od rysowanego aktualnie boku, y i z to mają wartość z [a, b, -a, -b]`
+`pos_y = current_position[1] + y/steps*step      #steps różni się w zależności od rysowanego aktualnie boku, y i z przyjmują wartość z: [a, b, -a, -b]`
 
 `pos_z = current_position[2] + z/steps*step`
 
