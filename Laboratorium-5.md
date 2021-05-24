@@ -1,1 +1,69 @@
-## Uruchomienie
+## Laboratorium 5
+
+## Zbudowanie
+`colcon build --packages-select lab5_interfaces`
+
+`colcon build --packages-select lab5`
+
+# Uruchomienie
+Aby uruchomić program, należy użyć podanych komend:
+
+`ros2 launch lab5 lab5.launch.py` - uruchomienie wizualizacji robota w programie rviz oraz joint_state_publisher
+
+`ros2 launch lab5 jint.launch.py` - uruchomienie węzła ikin rozwiązującego kinematykę odwrotną oraz service oint
+
+`ros2 run lab5 oint_client <a> <b> <time> <method>` - uruchomienie ocmd.py - client'a oint, przyjmującego parametry do rysowania prostokąta lub elipsy
+
+Po uruchomieniu programu RViz należy skorzystać z opcji _add_ w lewym dolnym rogu, a następnie dodać _Marker_Array_ z zakładki _by topic_. Pozwoli to nam zwizualizować ruch końcówki robota w programie.
+
+# Pozostale pliki zrodlowe:
+
+## /urdf
+`robot_lab2.urdf.xml` - zapis konstrukcji naszego robota w notacji _urdf_ (z poprzedniego zadania)
+
+`robot_lab2.rviz` - plik uruchamiany w programie rviz (reprezentacja robota)
+
+`links_xyz.json` - plik z jednego z poprzednich laboratoriów, który zawiera długości poszczególnych linków, które są potrzebne do wyliczania kinematyki odwrotnej
+
+## /lab5_interfaces
+`InvKin.srv` - plik będący customowym servicem wykorzystywanym do zadawania parametrów podczas uruchamiania oint_client
+
+struktura pliku `InvKin.srv`:
+ 
+`float64 a   #a,b - długości boków prostokąta lub półosi elipsy`</br>
+
+`float64 b`</br>   
+
+`float64 time      #czas`</br>
+
+`string method    #metoda (rectangle/ellipse)`</br>
+
+`string output`
+
+## metody
+
+__Ruch po prostokącie__
+W pierwszej wersji zadajemy końcówce polecenie ruchu po prostokącie. Zdecydowaliśmy, że podzielimy ten proces na 4 kroki:
+- ruch w prawo o a,
+- ruch do góry o b,
+- ruch w lewo o a,
+- ruch w dół o -b;
+
+W obu wersjach czyli (__Ruch po prostokącie__ i __Ruch po elipsie__) interpolując ruch po danym kształcie zmieniamy tylko współrzędne __y__ i __z__ w następujący sposób:
+
+__Prostokąt:__
+pos_y = current_position[1] + y/steps*step  #steps różni się w zależności od rysowanego aktualnie boku, y i z to mają wartość z [a, b, -a, -b]
+pos_z = current_position[2] + z/steps*step
+
+__Elipsa:__
+pos_y = current_position[1] + a*cos(2*pi*step/steps)
+pos_z = current_position[2] + b*sin(2*pi*step/steps)
+
+## Zrzuty ekranu:
+
+Struktura komunikacji między węzłami:
+
+Ruch końcówki po prostokącie:
+
+Ruch końcówki po elipsie:
+ 
