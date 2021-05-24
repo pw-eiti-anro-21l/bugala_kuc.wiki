@@ -1,6 +1,6 @@
 # Laboratorium 5
 
-## Zbudowanie
+# Zbudowanie
 `colcon build --packages-select lab5_interfaces`
 
 `colcon build --packages-select lab5`
