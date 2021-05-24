@@ -78,7 +78,7 @@ Ruch końcówki po prostokącie:
 Ruch końcówki po elipsie:
 ![Zrzut ekranu 2021-05-24 o 10 13 27](https://user-images.githubusercontent.com/80012865/119322469-f27acc80-bc7d-11eb-859f-11dafcdb038f.png)
 
-
+## Wykresy dla wybranych zadanych wartości parametrów figur
 
 </br>_Wykres wartości stawów dla ruchu po prostokącie_
 
