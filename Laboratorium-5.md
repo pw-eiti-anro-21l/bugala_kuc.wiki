@@ -66,8 +66,10 @@ __Elipsa:__
 ## Zrzuty ekranu:
 
 Struktura komunikacji między węzłami:
+![Zrzut ekranu 2021-05-24 o 10 03 53](https://user-images.githubusercontent.com/80012865/119322285-c7907880-bc7d-11eb-8944-c84d524d72a5.png)
 
 Ruch końcówki po prostokącie:
+![Zrzut ekranu 2021-05-24 o 10 04 17](https://user-images.githubusercontent.com/80012865/119322429-eabb2800-bc7d-11eb-9886-e713cbd6a729.png)
 
 Ruch końcówki po elipsie:
- 
+![Zrzut ekranu 2021-05-24 o 10 13 27](https://user-images.githubusercontent.com/80012865/119322469-f27acc80-bc7d-11eb-859f-11dafcdb038f.png)
