@@ -59,9 +59,9 @@ __Prostokąt:__
 
 __Elipsa:__
 
-pos_y = current_position[1] + a*cos(2*pi*step/steps)
+`pos_y = current_position[1] + a*cos(2*pi*step/steps)`
 
-pos_z = current_position[2] + b*sin(2*pi*step/steps)
+`pos_z = current_position[2] + b*sin(2*pi*step/steps)`
 
 ## Zrzuty ekranu:
 
