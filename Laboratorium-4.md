@@ -12,7 +12,7 @@ Aby uruchomić program, należy użyć podanych komend:
 
 `ros2 launch lab4 jint.launch.py` - uruchomienie service dla węzła interpolującego trajektorię w przestrzeni konfiguracyjnej
 
-`ros2 run lab4 jint_client <joint_0_1_sv> <joint_1_2_sv> <joint_2_3_sv> <time> <method>` - uruchomienie client'a węzła interpolującego trajektorię w przestrzeni konfiguracyjnej
+`ros2 run lab4 jint_client <joint_0_1_sv> <joint_1_2_sv> <joint_2_3_sv> <time> <method> ext` - uruchomienie client'a węzła interpolującego trajektorię w przestrzeni konfiguracyjnej
 
 ## wersja __oint__
 `ros2 launch lab4 lab4.launch.py` - uruchomienie wizualizacji robota w programie rviz oraz joint_state_publisher
@@ -76,9 +76,13 @@ struktura pliku `OInterpolation.srv`:
 
 `string method    #metoda interpolacji`</br>
 
+`string version #nalezy podac ext`</br>
+
+
+
 `string output`
 
-## metody interpolacji
+## Metody interpolacji
 __Interpolacja liniowa__
 
 W wersji podstawowej zastosowaliśmy interpolację liniową, a więc prędkość końcówki robota była stała podczas trwania całego procesu interpolacji.
