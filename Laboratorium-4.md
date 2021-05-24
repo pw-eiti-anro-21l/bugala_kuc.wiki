@@ -80,9 +80,11 @@ struktura pliku `OInterpolation.srv`:
 
 ## metody interpolacji
 __Interpolacja liniowa__
+
 W wersji podstawowej zastosowaliśmy interpolację liniową, a więc prędkość końcówki robota była stała podczas trwania całego procesu interpolacji.
 
 __Interpolacja trapezowa__ 
+
 W wersji rozszerzonej zastosowaliśmy interpolację trapezową.
 Interpolacja ta polega na ustaleniu zmiennych prędkości poruszania się stawów. Początkowo, prędkość jednostajnie rośnie od 0 (wartości początkowej) do wartości maksymalnej. Następnie przez ustalony okres czasu wartość maksymalna prędkości jest podtrzymywana, aby ostatecznie przejść do fazy zwalniania - prędkość zmniejszana jest również liniowo. Taka interpolacja jest bardziej zbliżona do rzeczywistych warunków. 
 
@@ -91,6 +93,10 @@ Czas w którym prędkości końcówki jest stała: od 0.25 do 0.75 czasu trwania
 Czas w którym prędkości końcówki maleje liniowo: od 0.75 czasu trwania ruchu do końca.
 
 Po testach ustaliliśmy powyższe czasy, a następnie wyliczyliśmy jaki jest stosunek maksymalnej prędkości przy interpolacji trapezowej wzgledem interpolacji liniowej.
+
+Poprawność interpolacji położenia stawów dla jint, możemy sprawdzić wpisując w nowe okno konsoli polecenie:
+
+`ros2 topic echo /joint_states`
 
 ## Zrzuty ekranu
 
