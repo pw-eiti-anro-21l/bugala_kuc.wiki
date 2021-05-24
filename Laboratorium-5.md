@@ -80,14 +80,15 @@ Ruch końcówki po elipsie:
 
 
 
-Wykres wartości stawów dla ruchu po prostokącie:
+</br>_Wykres wartości stawów dla ruchu po prostokącie_
 
- </br>
 ![Zrzut ekranu](https://user-images.githubusercontent.com/80178177/119369771-d7777f00-bcb4-11eb-965b-0cc1baf18cad.png)
 
+</br>_Wykres wartości stawów dla ruchu po elipsie_
 
-Wykres wartości stawów dla ruchu po elipsie: </br>
 ![image](https://user-images.githubusercontent.com/80178177/119370193-4e147c80-bcb5-11eb-9e76-5f8229013356.png)
+
+</br>
 
 W obu przypadkach kolory kolejno niebieski, czerwony, żółty odpowiadają stawom 0_1, 1_2, 2_3. Podążanie za obwodem zadanej figury poprzedza ruch do pozycji początkowej ruchu.
 
